@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You're In! — The Old Guy AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: linear-gradient(160deg, #000000 0%, #080200 35%, #110400 65%, #090100 100%);
+    min-height: 100vh;
+    font-family: 'Inter', system-ui, sans-serif;
+    color: #f0e8d8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+  }
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: linear-gradient(rgba(255,100,0,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,100,0,0.035) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+  .card {
+    background: rgba(14,5,0,0.92);
+    border: 1px solid rgba(240,192,64,0.45);
+    border-radius: 8px;
+    padding: 3.5rem 2.5rem;
+    max-width: 520px;
+    width: 100%;
+    box-shadow: 0 0 60px rgba(240,192,64,0.15), 0 0 120px rgba(240,192,64,0.06);
+    position: relative;
+    z-index: 1;
+  }
+  .bolt { font-size: 3.5rem; margin-bottom: 1.5rem; display: block; filter: drop-shadow(0 0 12px rgba(240,192,64,0.8)); }
+  h1 {
+    font-family: 'Orbitron', monospace;
+    font-size: clamp(1.5rem, 5vw, 2.2rem);
+    font-weight: 900;
+    color: #f0c040;
+    text-shadow: 0 0 25px rgba(240,192,64,0.55);
+    margin-bottom: 1rem;
+  }
+  .sub {
+    font-size: 1rem;
+    color: #e0e0e0;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+  }
+  .motto {
+    font-family: 'Orbitron', monospace;
+    font-size: 0.78rem;
+    color: #f0c040;
+    letter-spacing: 0.08em;
+    font-style: italic;
+    text-shadow: 0 0 10px rgba(240,192,64,0.5);
+    margin-bottom: 2.5rem;
+  }
+  .back-btn {
+    display: inline-block;
+    border: 1px solid rgba(240,192,64,0.5);
+    color: #f0c040;
+    font-family: 'Orbitron', monospace;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 0.75rem 1.75rem;
+    border-radius: 3px;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+  .back-btn:hover { background: rgba(240,192,64,0.1); box-shadow: 0 0 16px rgba(240,192,64,0.3); }
+  .footer { margin-top: 2rem; font-size: 0.7rem; color: rgba(240,192,64,0.35); font-family: 'Orbitron', monospace; letter-spacing: 0.1em; }
+</style>
+</head>
+<body>
+<div class="card">
+  <span class="bolt">⚡</span>
+  <h1>Great Scott — You're In!</h1>
+  <p class="sub">Welcome to The Old Guy AI. Your first issue lands in your inbox this Monday at 9 AM.<br><br>Check your spam folder if you don't see it — and add us to your contacts so we never miss you.</p>
+  <p class="motto">"Where we're going, we don't need employees."</p>
+  <a href="https://theoldguyai.github.io" class="back-btn">← Back to Home</a>
+  <div class="footer">The Old Guy AI · Powered by Overhill Valley Digital Ventures</div>
+</div>
+</body>
+</html>
